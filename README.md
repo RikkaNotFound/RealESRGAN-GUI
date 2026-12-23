@@ -1,5 +1,7 @@
 # RealESRGAN GUI
 
+简体中文 | [English](README_EN.md)
+
 基于 [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN)（ncnn-vulkan）的 Windows 图形界面，支持单图放大、GIF / 动画 WebP 逐帧放大和文件夹批量处理。
 
 ## 功能
@@ -98,9 +100,5 @@ python main.py
 - [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) — 算法与模型，xinntao（BSD-3-Clause）
 - [realesrgan-ncnn-vulkan](https://github.com/nihui/realesrgan-ncnn-vulkan) — ncnn 推理引擎，nihui
 - [CustomTkinter](https://github.com/TomSchimansky/CustomTkinter) · Pillow · psutil · tkinterdnd2 · ctkmessagebox3
-
-## 许可证
-
-本项目代码采用 MIT License。
 
 模型、推理引擎等第三方组件归原作者所有，遵循各自的许可证。
