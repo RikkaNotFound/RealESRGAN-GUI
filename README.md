@@ -95,6 +95,17 @@ python main.py
 - `realesrgan-ncnn-vulkan.exe`（[realesrgan-ncnn-vulkan](https://github.com/nihui/realesrgan-ncnn-vulkan)）
 - `models\` 文件夹（`*.param` + `*.bin`，可来自 [Real-ESRGAN v0.2.5.0 的 ncnn-vulkan 发布包](https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.2.5.0)）
 
+## Windows 打包
+
+在安装上述依赖的 Python 环境中运行：
+
+```powershell
+python -m pip install pyinstaller
+.\build.cmd
+```
+
+脚本将 `assets/butterfly.ico` 嵌入 EXE，并将窗口图标、关于页 Logo 和语言文件一并打包。将上面的推理引擎和 `models` 文件夹复制到 `dist\RealESRGAN-GUI\`，与 `RealESRGAN-GUI.exe` 放在一起。
+
 ## 致谢
 
 - [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) — 算法与模型，xinntao（BSD-3-Clause）
